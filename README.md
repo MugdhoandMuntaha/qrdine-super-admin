@@ -1,6 +1,6 @@
 # QR Dine — Platform Super Admin
 
-Multi-tenant platform control plane for restaurant approvals, plans, billing, analytics, security, maintenance mode, and global configuration.
+Multi-tenant platform control plane with Supabase Auth (login, signup, magic link & callback) for restaurant approvals, plans, billing, analytics, security, maintenance mode, and global configuration.
 
 > Standalone build of `apps/super-admin` from the [qrdine_bd](https://github.com/MugdhoandMuntaha/qrdine_bd) monorepo. Includes bundled `@qrdine/ui` at `./packages/ui` so it installs and builds independently (e.g. on Vercel).
 
